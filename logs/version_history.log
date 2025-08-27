@@ -1,0 +1,478 @@
+2025-08-22 23:49:43,406 - INFO - 버전 생성: src/main.py -> src/main_08222349.py
+2025-08-22 23:49:43,406 - INFO - 변경 사항: LangSmith 통합 전 백업
+2025-08-22 23:49:43,406 - INFO - 버전 생성: src/utils/document_loaders.py -> src/utils/document_loaders_08222349.py
+2025-08-22 23:49:43,406 - INFO - 변경 사항: LangSmith 통합 전 백업
+2025-08-22 23:49:43,406 - INFO - 버전 생성: src/components/vectorstores.py -> src/components/vectorstores_08222349.py
+2025-08-22 23:49:43,407 - INFO - 변경 사항: LangSmith 통합 전 백업
+2025-08-22 23:49:43,407 - INFO - 버전 생성: conf/config.yaml -> conf/config_08222349.yaml
+2025-08-22 23:49:43,407 - INFO - 변경 사항: LangSmith 통합 전 백업
+2025-08-23 00:46:04,414 - INFO - 버전 생성: src/main.py -> src/main_08230046.py
+2025-08-23 00:46:04,415 - INFO - 변경 사항: 모델 비교 기능 추가 전 백업
+2025-08-23 00:46:04,416 - INFO - 버전 생성: src/utils/document_loaders.py -> src/utils/document_loaders_08230046.py
+2025-08-23 00:46:04,417 - INFO - 변경 사항: 모델 비교 기능 추가 전 백업
+2025-08-23 00:46:04,418 - INFO - 버전 생성: src/components/vectorstores.py -> src/components/vectorstores_08230046.py
+2025-08-23 00:46:04,418 - INFO - 변경 사항: 모델 비교 기능 추가 전 백업
+2025-08-23 00:46:04,418 - INFO - 버전 생성: conf/config.yaml -> conf/config_08230046.yaml
+2025-08-23 00:46:04,418 - INFO - 변경 사항: 모델 비교 기능 추가 전 백업
+2025-08-23 00:58:25,816 - INFO - 버전 생성: src/main.py -> src/main_08230058.py
+2025-08-23 00:58:25,816 - INFO - 변경 사항: 웹 인터페이스 구현 전 백업
+2025-08-23 00:58:25,817 - INFO - 버전 생성: src/utils/document_loaders.py -> src/utils/document_loaders_08230058.py
+2025-08-23 00:58:25,817 - INFO - 변경 사항: 웹 인터페이스 구현 전 백업
+2025-08-23 00:58:25,817 - INFO - 버전 생성: src/components/vectorstores.py -> src/components/vectorstores_08230058.py
+2025-08-23 00:58:25,817 - INFO - 변경 사항: 웹 인터페이스 구현 전 백업
+2025-08-23 00:58:25,817 - INFO - 버전 생성: conf/config.yaml -> conf/config_08230058.yaml
+2025-08-23 00:58:25,817 - INFO - 변경 사항: 웹 인터페이스 구현 전 백업
+2025-08-23 01:03:15,372 - INFO - === 웹 인터페이스 구현 완료 ===
+2025-08-23 01:03:15,373 - INFO - Streamlit 웹 인터페이스 v1.0 구현: src/web/streamlit_app_v1.py
+2025-08-23 01:03:15,373 - INFO - - 기능: 캐싱된 RAG 파이프라인, 대화형 차트, 그라디언트 스타일링
+2025-08-23 01:03:15,373 - INFO - - 특징: 실시간 진행바, 성능 메트릭 비교, 상세 응답 분석
+2025-08-23 01:03:15,373 - INFO - Gradio 웹 인터페이스 v2.0 구현: src/web/gradio_app_v2.py
+2025-08-23 01:03:15,373 - INFO - - 기능: 고급 테마, 드롭다운 질문 선택, 실시간 차트
+2025-08-23 01:03:15,373 - INFO - - 특징: 글로벌 파이프라인 관리, 다른 아키텍처 접근법
+2025-08-23 01:03:15,373 - INFO - === 웹 인터페이스 테스트 준비 완료 ===
+2025-08-23 01:03:43,145 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 01:03:43,146 - INFO - 프로젝트: langchain-rag-project-gradio
+2025-08-23 01:03:43,146 - INFO - 세션: gradio-session_20250823_010343
+2025-08-23 01:03:43,399 - INFO - HTTP Request: GET http://localhost:7861/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-08-23 01:03:43,415 - INFO - HTTP Request: HEAD http://localhost:7861/ "HTTP/1.1 200 OK"
+2025-08-23 01:08:10,451 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-08-23 01:08:12,844 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 01:08:13,564 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-08-23 01:08:16,885 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 01:14:31,124 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 01:14:31,124 - INFO - 프로젝트: langchain-rag-project-gradio
+2025-08-23 01:14:31,124 - INFO - 세션: gradio-session_20250823_011431
+2025-08-23 09:45:59,819 - INFO - === 웹 인터페이스 테스트 완료 ===
+2025-08-23 09:45:59,820 - INFO - ✅ Streamlit v1.0 실행 성공: http://localhost:8501
+2025-08-23 09:45:59,820 - INFO - ✅ Gradio v2.0 실행 성공: http://localhost:7861
+2025-08-23 09:45:59,820 - INFO - ✅ 모델 비교 기능 정상 작동 확인 (API 호출 성공)
+2025-08-23 09:45:59,820 - INFO - ✅ 캐싱 문제 해결 (@st.cache_resource 사용)
+2025-08-23 09:45:59,820 - INFO - === 프로젝트 완성 ===
+2025-08-23 09:54:26,610 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-08-23 09:54:31,684 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 09:54:32,040 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-08-23 09:54:35,731 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 12:49:35,326 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-08-23 12:49:39,481 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 12:49:40,044 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-08-23 12:49:44,578 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 13:49:54,061 - INFO - === 법률 도메인 시스템 구현 완료 ===
+2025-08-23 13:49:54,062 - INFO - 📚 데이터: 17개 대법원 판례 JSON 파일 로드
+2025-08-23 13:49:54,062 - INFO - 🔍 질문: 취업규칙 불이익 변경, 퇴직금 지급 기일 등 법률 질문
+2025-08-23 13:49:54,062 - INFO - ⚖️ Streamlit Law v3.0 실행: http://localhost:8502
+2025-08-23 13:49:54,062 - INFO - ⚖️ Gradio Law v5.0 실행: http://localhost:7863
+2025-08-23 13:49:54,062 - INFO - 🤖 모델: GPT-4o vs Claude-3.5-Haiku 비교
+2025-08-23 13:49:54,062 - INFO - ✨ 특징: 키워드 기반 판례 검색, 실시간 모델 비교, 성능 차트
+2025-08-23 13:49:54,063 - INFO - === 법률 AI 분석 시스템 완성 ===
+2025-08-23 13:57:00,437 - INFO - === 최종 수정 완료 ===
+2025-08-23 13:57:00,438 - INFO - 🔧 문제 해결: Import 오류 수정
+2025-08-23 13:57:00,438 - INFO - ✅ Streamlit Law v6.0 실행 성공: http://localhost:8503
+2025-08-23 13:57:00,438 - INFO - ✅ Gradio Law v5.0 실행 성공: http://localhost:7863
+2025-08-23 13:57:00,438 - INFO - 🚀 두 인터페이스 모두 정상 작동
+2025-08-23 13:57:00,438 - INFO - 📚 17개 판례 기반 키워드 검색 시스템
+2025-08-23 13:57:00,438 - INFO - 🤖 GPT-4o vs Claude-3.5-Haiku 실시간 비교
+2025-08-23 13:57:00,438 - INFO - === 법률 도메인 AI 시스템 최종 완성 ===
+2025-08-23 14:04:52,978 - INFO - === Gradio 차트 문제 해결 완료 ===
+2025-08-23 14:04:52,978 - INFO - 🔧 수정 내용: Plotly HTML → Matplotlib Plot 변경
+2025-08-23 14:04:52,979 - INFO - 📊 차트 기능: 막대 그래프 + 응답시간 표시
+2025-08-23 14:04:52,979 - INFO - ✅ Gradio Law v5.0 정상 작동: http://localhost:7863
+2025-08-23 14:04:52,979 - INFO - ✅ Streamlit Law v6.0 정상 작동: http://localhost:8503
+2025-08-23 14:04:52,979 - INFO - 🎯 두 인터페이스 모두 완벽한 성능 비교 차트 제공
+2025-08-23 14:04:52,979 - INFO - === 법률 도메인 시스템 최종 완성 ===
+2025-08-23 14:28:07,055 - INFO - === RAG 성능 개선 비교 분석 시작 v08231426 ===
+2025-08-23 14:28:07,055 - WARNING - LANGCHAIN_API_KEY가 설정되지 않았습니다. LangSmith 추적이 비활성화됩니다.
+2025-08-23 14:28:14,578 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:28:14,593 - ERROR - RAG 성능 개선 분석 중 오류: can only concatenate str (not "NoneType") to str
+2025-08-23 14:28:45,095 - INFO - === RAG 성능 개선 비교 분석 시작 v08231426 ===
+2025-08-23 14:28:45,095 - WARNING - LANGCHAIN_API_KEY가 설정되지 않았습니다. LangSmith 추적이 비활성화됩니다.
+2025-08-23 14:28:51,251 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:29:05,506 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:29:11,042 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:29:20,758 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:29:24,871 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:29:31,874 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:29:37,376 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:29:46,587 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:29:54,520 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:29:59,492 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:30:04,657 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:30:15,652 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:30:15,653 - ERROR - RAG 성능 개선 분석 중 오류: unsupported operand type(s) for /: 'str' and 'str'
+2025-08-23 14:30:38,734 - INFO - === RAG 성능 개선 비교 분석 시작 v08231426 ===
+2025-08-23 14:30:38,735 - WARNING - LANGCHAIN_API_KEY가 설정되지 않았습니다. LangSmith 추적이 비활성화됩니다.
+2025-08-23 14:30:43,022 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:30:48,794 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:30:55,294 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:31:04,536 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:31:10,106 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:31:13,129 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:31:17,912 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:31:26,333 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:31:34,096 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:31:39,180 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:31:45,374 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:31:56,332 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:31:56,334 - INFO - RAG 성능 개선 분석 완료 - 결과: results/rag_improvement_comparison/rag_improvement_results_20250823_143156.json
+2025-08-23 14:32:33,846 - INFO - === RAG 성능 개선 비교 시스템 v08231426 구현 완료 ===
+2025-08-23 14:32:33,846 - INFO - 📊 분석 결과 요약:
+2025-08-23 14:32:33,846 - INFO - - GPT-4o 평균 개선 점수: 80.8/100 (우수)
+2025-08-23 14:32:33,846 - INFO - - Claude-3.5 평균 개선 점수: 59.2/100 (양호)
+2025-08-23 14:32:33,846 - INFO - - GPT-4o 평균 처리시간: -1.23초 (더 빨라짐)
+2025-08-23 14:32:33,846 - INFO - - Claude-3.5 평균 처리시간: +3.71초 (증가)
+2025-08-23 14:32:33,846 - INFO - 🎯 핵심 성과:
+2025-08-23 14:32:33,846 - INFO - - 순수 LLM vs RAG 적용 4가지 조합 비교 완료
+2025-08-23 14:32:33,846 - INFO - - 개선도 분석 알고리즘 구현 (사건번호 인용, 법률 키워드)
+2025-08-23 14:32:33,846 - INFO - - 17개 판례 기반 키워드 검색 시스템
+2025-08-23 14:32:33,846 - INFO - - JSON/Markdown 상세 보고서 자동 생성
+2025-08-23 14:32:33,847 - INFO - - 한국시간 기반 버전 관리 (_08231426)
+2025-08-23 14:32:33,847 - INFO - === RAG 개선 효과 검증 시스템 완성 ===
+2025-08-23 14:45:00,323 - INFO - === 이전 버전 파일 정리 시작 v08231444 ===
+2025-08-23 14:45:00,323 - INFO - 목표: 사용되지 않는 이전 버전들을 아카이브로 이동
+2025-08-23 14:47:47,478 - INFO - === 이전 버전 파일 정리 완료 v08231444 ===
+2025-08-23 14:47:47,479 - INFO - 📦 아카이브된 파일: 21개
+2025-08-23 14:47:47,479 - INFO - 📁 아카이브 위치: archive/obsolete_versions_08231444/
+2025-08-23 14:47:47,479 - INFO - ✅ 정리된 항목:
+2025-08-23 14:47:47,479 - INFO -   - 사용 불가 웹 인터페이스 4개 (Import 오류)
+2025-08-23 14:47:47,479 - INFO -   - 이전 타임스탬프 버전들 13개
+2025-08-23 14:47:47,479 - INFO -   - 이전 분석 결과 파일 2개
+2025-08-23 14:47:47,479 - INFO - 🎯 현재 활성 시스템:
+2025-08-23 14:47:47,479 - INFO -   - Streamlit Law v6.0: streamlit_law_simple_v6.py (포트 8503)
+2025-08-23 14:47:47,479 - INFO -   - Gradio Law v5.0: gradio_law_simple_v5.py (포트 7863)
+2025-08-23 14:47:47,479 - INFO -   - RAG 개선 비교: rag_improvement_comparison_08231426.py
+2025-08-23 14:47:47,479 - INFO - 📋 아카이브 문서: archive/obsolete_versions_08231444/README.md
+2025-08-23 14:47:47,479 - INFO - === 프로젝트 정리 완료 - 깔끔한 구조 달성 ===
+2025-08-23 14:57:59,617 - INFO - === RAG 성능 개선 비교 분석 시작 v08231426 ===
+2025-08-23 14:57:59,618 - WARNING - LANGCHAIN_API_KEY가 설정되지 않았습니다. LangSmith 추적이 비활성화됩니다.
+2025-08-23 14:58:05,189 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:58:17,066 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:58:23,359 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:58:34,359 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:58:37,293 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:58:41,087 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:58:46,486 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:58:55,146 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:59:02,895 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:59:08,368 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 14:59:14,899 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:59:26,539 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 14:59:26,541 - INFO - RAG 성능 개선 분석 완료 - 결과: results/rag_improvement_comparison/rag_improvement_results_20250823_145926.json
+2025-08-23 18:30:07,586 - INFO - === RAG 성능 개선 비교 완벽 분석 시작 v08231820 ===
+2025-08-23 18:30:07,587 - WARNING - LANGCHAIN_API_KEY가 설정되지 않았습니다. LangSmith 추적이 비활성화됩니다.
+2025-08-23 18:30:15,377 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:30:29,114 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:30:34,909 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 18:30:44,526 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 18:30:49,885 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:31:00,316 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:31:07,128 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 18:31:15,496 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 18:31:22,474 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:31:27,421 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:31:33,214 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 18:31:44,601 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 18:31:54,263 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:32:05,215 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:50:29,413 - INFO - === RAG 성능 개선 비교 완벽 분석 시작 v08231820 ===
+2025-08-23 18:50:29,415 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 18:50:29,415 - INFO - 프로젝트: law-rag-improvement-complete-v08231820
+2025-08-23 18:50:29,415 - INFO - 세션: rag-complete-session_20250823_185029_20250823_185029
+2025-08-23 18:50:35,891 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:50:48,888 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:50:55,050 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 18:51:03,906 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 18:51:08,202 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:51:13,016 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:51:18,448 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 18:51:26,813 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 18:51:32,361 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:51:37,356 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:51:43,136 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 18:51:53,830 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 18:52:05,321 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:52:16,835 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 18:52:28,031 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:34:00,618 - INFO - Gradio RAG 완벽 분석 시스템 초기화
+2025-08-23 19:34:00,620 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 19:34:00,620 - INFO - 프로젝트: gradio-rag-complete-v08231820
+2025-08-23 19:34:00,620 - INFO - 세션: gradio-session_20250823_193400_20250823_193400
+2025-08-23 19:34:01,180 - INFO - HTTP Request: GET http://localhost:7864/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-08-23 19:34:01,202 - INFO - HTTP Request: HEAD http://localhost:7864/ "HTTP/1.1 200 OK"
+2025-08-23 19:34:01,508 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-08-23 19:35:28,681 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 19:35:28,681 - INFO - 프로젝트: streamlit-rag-complete-v08231820
+2025-08-23 19:35:28,681 - INFO - 세션: streamlit-session_20250823_193528_20250823_193528
+2025-08-23 19:35:55,312 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:36:06,334 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:36:12,564 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:36:21,863 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:36:30,870 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:36:49,542 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:36:54,932 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:37:03,210 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:37:12,655 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:37:25,291 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:37:30,657 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:37:41,270 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:46:21,581 - INFO - Gradio RAG 완벽 분석 시스템 초기화
+2025-08-23 19:46:21,582 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 19:46:21,582 - INFO - 프로젝트: gradio-rag-complete-v08231820
+2025-08-23 19:46:21,582 - INFO - 세션: gradio-session_20250823_194621_20250823_194621
+2025-08-23 19:46:22,041 - INFO - HTTP Request: GET http://localhost:7864/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-08-23 19:46:22,057 - INFO - HTTP Request: HEAD http://localhost:7864/ "HTTP/1.1 200 OK"
+2025-08-23 19:46:22,376 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-08-23 19:47:55,533 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:48:04,521 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:48:10,783 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:48:23,156 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:48:27,834 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:48:31,473 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:48:36,845 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:48:46,109 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:48:52,370 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:48:59,887 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:49:06,782 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:49:18,711 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:53:34,172 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 19:53:34,175 - INFO - 프로젝트: streamlit-rag-complete-v08231820
+2025-08-23 19:53:34,175 - INFO - 세션: streamlit-session_20250823_195334_20250823_195334
+2025-08-23 19:53:47,099 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:53:54,255 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:54:00,653 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:54:10,287 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:54:12,793 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:54:16,384 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:54:22,574 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:54:30,802 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:54:38,651 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:54:45,127 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:54:51,254 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:55:01,146 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:55:47,353 - INFO - Gradio RAG 완벽 분석 시스템 초기화
+2025-08-23 19:55:47,354 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 19:55:47,354 - INFO - 프로젝트: gradio-rag-complete-v08231820
+2025-08-23 19:55:47,355 - INFO - 세션: gradio-session_20250823_195547_20250823_195547
+2025-08-23 19:55:47,795 - INFO - HTTP Request: GET http://localhost:7864/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-08-23 19:55:47,810 - INFO - HTTP Request: HEAD http://localhost:7864/ "HTTP/1.1 200 OK"
+2025-08-23 19:55:48,114 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-08-23 19:56:20,612 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:56:37,359 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:56:43,805 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:56:54,116 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:56:59,565 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:57:04,852 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:57:10,159 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:57:18,628 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:57:32,782 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:57:37,420 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 19:57:43,475 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 19:57:54,173 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 20:38:38,450 - INFO - Gradio RAG 완벽 분석 시스템 초기화
+2025-08-23 20:38:38,451 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 20:38:38,451 - INFO - 프로젝트: gradio-rag-complete-v08231820
+2025-08-23 20:38:38,451 - INFO - 세션: gradio-session_20250823_203838_20250823_203838
+2025-08-23 20:38:38,897 - INFO - HTTP Request: GET http://localhost:7864/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-08-23 20:38:38,911 - INFO - HTTP Request: HEAD http://localhost:7864/ "HTTP/1.1 200 OK"
+2025-08-23 20:38:39,243 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-08-23 20:39:39,636 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 20:39:51,803 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 20:39:58,161 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 20:40:08,489 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 20:40:10,870 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 20:40:16,575 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 20:40:22,170 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 20:40:31,784 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 20:40:38,759 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 20:40:43,910 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 20:40:48,879 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 20:40:59,571 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 20:51:44,804 - INFO - Gradio RAG 완벽 분석 시스템 초기화
+2025-08-23 20:51:44,806 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 20:51:44,806 - INFO - 프로젝트: gradio-rag-complete-v08231820
+2025-08-23 20:51:44,806 - INFO - 세션: gradio-session_20250823_205144_20250823_205144
+2025-08-23 20:51:45,238 - INFO - HTTP Request: GET http://localhost:7864/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-08-23 20:51:45,250 - INFO - HTTP Request: HEAD http://localhost:7864/ "HTTP/1.1 200 OK"
+2025-08-23 20:51:45,562 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-08-23 20:56:03,026 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 20:56:08,552 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 20:56:14,785 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 20:56:26,197 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 20:56:30,088 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 20:56:34,057 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 20:56:40,144 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 20:56:49,814 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 20:56:58,555 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 20:57:03,879 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 20:57:08,985 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 20:57:19,908 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 21:02:41,155 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 21:02:47,144 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 21:02:52,553 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 21:03:03,606 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 21:08:04,362 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 21:08:10,516 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 21:08:15,911 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 21:08:25,113 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 21:08:28,353 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 21:08:33,283 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 21:08:38,562 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 21:08:47,515 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 21:08:52,537 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 21:08:58,410 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 21:09:03,454 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 21:09:13,620 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 22:50:46,482 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:50:46,484 - INFO - 법률 정확성 평가 완료 - 총점: 7.5/100점
+2025-08-23 22:51:01,171 - INFO - === 법률 정확성 기반 RAG 분석 시작 v08240001 ===
+2025-08-23 22:51:01,172 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 22:51:01,173 - INFO - 프로젝트: legal-accuracy-rag-v08240001
+2025-08-23 22:51:01,173 - INFO - 세션: legal-accuracy-session_20250823_225101_20250823_225101
+2025-08-23 22:51:13,786 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:51:23,943 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:51:23,949 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:51:23,950 - INFO - 법률 정확성 평가 완료 - 총점: 15.0/100점
+2025-08-23 22:51:29,703 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 22:51:39,342 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 22:51:39,343 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:51:39,343 - INFO - 법률 정확성 평가 완료 - 총점: 3.0/100점
+2025-08-23 22:51:42,749 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:51:53,241 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:51:53,242 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:51:53,243 - INFO - 법률 정확성 평가 완료 - 총점: 14.0/100점
+2025-08-23 22:51:59,206 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 22:52:07,601 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 22:52:07,603 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:52:07,603 - INFO - 법률 정확성 평가 완료 - 총점: 12.0/100점
+2025-08-23 22:52:14,851 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:52:25,411 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:52:25,413 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:52:25,413 - INFO - 법률 정확성 평가 완료 - 총점: 15.0/100점
+2025-08-23 22:52:30,915 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 22:52:40,509 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 22:52:40,510 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:52:40,511 - INFO - 법률 정확성 평가 완료 - 총점: 5.0/100점
+2025-08-23 22:53:20,335 - INFO - 법률 정확성 Gradio 시스템 초기화
+2025-08-23 22:53:20,337 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 22:53:20,337 - INFO - 프로젝트: gradio-legal-accuracy-v08240001
+2025-08-23 22:53:20,337 - INFO - 세션: gradio-session_20250823_225320_20250823_225320
+2025-08-23 22:53:20,762 - INFO - HTTP Request: GET http://localhost:7865/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-08-23 22:53:20,782 - INFO - HTTP Request: HEAD http://localhost:7865/ "HTTP/1.1 200 OK"
+2025-08-23 22:53:20,985 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-08-23 22:58:02,879 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:58:13,989 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:58:13,992 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:58:13,993 - INFO - 법률 정확성 평가 완료 - 총점: 12.0/100점
+2025-08-23 22:58:19,835 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 22:58:28,169 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 22:58:28,171 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:58:28,171 - INFO - 법률 정확성 평가 완료 - 총점: 8.0/100점
+2025-08-23 22:58:32,496 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:58:42,648 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:58:42,651 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:58:42,651 - INFO - 법률 정확성 평가 완료 - 총점: 14.0/100점
+2025-08-23 22:58:48,111 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 22:58:57,766 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 22:58:57,768 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:58:57,768 - INFO - 법률 정확성 평가 완료 - 총점: 12.0/100점
+2025-08-23 22:59:02,702 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:59:13,581 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:59:13,583 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:59:13,584 - INFO - 법률 정확성 평가 완료 - 총점: 11.0/100점
+2025-08-23 22:59:19,848 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 22:59:29,473 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 22:59:29,474 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:59:29,474 - INFO - 법률 정확성 평가 완료 - 총점: 5.0/100점
+2025-08-23 22:59:37,396 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:59:48,290 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 22:59:48,295 - INFO - 법률 정확성 평가 시작
+2025-08-23 22:59:48,296 - INFO - 법률 정확성 평가 완료 - 총점: 15.0/100점
+2025-08-23 22:59:54,476 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:00:03,376 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:00:03,377 - INFO - 법률 정확성 평가 시작
+2025-08-23 23:00:03,377 - INFO - 법률 정확성 평가 완료 - 총점: 8.0/100점
+2025-08-23 23:00:07,302 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:00:25,346 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:00:25,364 - INFO - 법률 정확성 평가 시작
+2025-08-23 23:00:25,364 - INFO - 법률 정확성 평가 완료 - 총점: 14.0/100점
+2025-08-23 23:00:31,020 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:00:37,607 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:00:37,609 - INFO - 법률 정확성 평가 시작
+2025-08-23 23:00:37,609 - INFO - 법률 정확성 평가 완료 - 총점: 5.0/100점
+2025-08-23 23:00:44,028 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:00:55,859 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:00:55,860 - INFO - 법률 정확성 평가 시작
+2025-08-23 23:00:55,861 - INFO - 법률 정확성 평가 완료 - 총점: 8.0/100점
+2025-08-23 23:01:01,227 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:01:11,181 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:01:11,183 - INFO - 법률 정확성 평가 시작
+2025-08-23 23:01:11,183 - INFO - 법률 정확성 평가 완료 - 총점: 5.0/100점
+2025-08-23 23:08:19,042 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:08:27,619 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:08:27,627 - INFO - 법률 정확성 평가 시작
+2025-08-23 23:08:27,627 - INFO - 법률 정확성 평가 완료 - 총점: 12.0/100점
+2025-08-23 23:08:34,508 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:08:49,574 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:08:49,579 - INFO - 법률 정확성 평가 시작
+2025-08-23 23:08:49,580 - INFO - 법률 정확성 평가 완료 - 총점: 5.0/100점
+2025-08-23 23:08:53,962 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:11:42,523 - INFO - Gradio RAG 완벽 분석 시스템 초기화
+2025-08-23 23:11:42,525 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 23:11:42,525 - INFO - 프로젝트: gradio-rag-complete-v08231820
+2025-08-23 23:11:42,525 - INFO - 세션: gradio-session_20250823_231142_20250823_231142
+2025-08-23 23:11:43,099 - INFO - HTTP Request: GET http://localhost:7864/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-08-23 23:11:43,129 - INFO - HTTP Request: HEAD http://localhost:7864/ "HTTP/1.1 200 OK"
+2025-08-23 23:11:43,408 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-08-23 23:12:27,729 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:12:38,266 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:12:38,268 - INFO - 법률 정확성 평가 시작
+2025-08-23 23:12:38,270 - INFO - 법률 정확성 평가 완료 - 총점: 12.0/100점
+2025-08-23 23:12:44,536 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:12:54,246 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:12:54,247 - INFO - 법률 정확성 평가 시작
+2025-08-23 23:12:54,247 - INFO - 법률 정확성 평가 완료 - 총점: 8.0/100점
+2025-08-23 23:12:58,120 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:13:06,973 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:13:06,975 - INFO - 법률 정확성 평가 시작
+2025-08-23 23:13:06,975 - INFO - 법률 정확성 평가 완료 - 총점: 14.0/100점
+2025-08-23 23:13:13,052 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:13:22,545 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:13:22,553 - INFO - 법률 정확성 평가 시작
+2025-08-23 23:13:22,554 - INFO - 법률 정확성 평가 완료 - 총점: 12.0/100점
+2025-08-23 23:13:32,764 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:13:41,974 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:13:41,977 - INFO - 법률 정확성 평가 시작
+2025-08-23 23:13:41,977 - INFO - 법률 정확성 평가 완료 - 총점: 15.0/100점
+2025-08-23 23:13:47,421 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:13:59,316 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:13:59,320 - INFO - 법률 정확성 평가 시작
+2025-08-23 23:13:59,321 - INFO - 법률 정확성 평가 완료 - 총점: 8.0/100점
+2025-08-23 23:38:17,112 - INFO - Gradio RAG 완벽 분석 시스템 초기화
+2025-08-23 23:38:17,113 - INFO - LangSmith 자동 추적이 활성화되었습니다.
+2025-08-23 23:38:17,113 - INFO - 프로젝트: gradio-rag-complete-v08231820
+2025-08-23 23:38:17,113 - INFO - 세션: gradio-session_20250823_233817_20250823_233817
+2025-08-23 23:38:17,621 - INFO - HTTP Request: GET http://localhost:7864/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-08-23 23:38:17,637 - INFO - HTTP Request: HEAD http://localhost:7864/ "HTTP/1.1 200 OK"
+2025-08-23 23:38:17,939 - INFO - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-08-23 23:42:32,429 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:42:44,933 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:42:50,710 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:42:59,617 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:43:03,842 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:43:13,525 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:43:20,519 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:43:29,236 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:43:37,909 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:43:44,244 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:43:50,043 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:44:00,089 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:44:46,813 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:44:57,479 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:45:03,976 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:45:14,262 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:45:18,709 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:45:24,580 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:45:30,967 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:45:39,982 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:45:50,239 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:46:03,728 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-23 23:46:09,827 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-23 23:46:20,301 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"

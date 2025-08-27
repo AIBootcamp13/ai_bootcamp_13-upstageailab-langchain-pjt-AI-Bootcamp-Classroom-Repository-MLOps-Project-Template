@@ -1,0 +1,14 @@
+╭───────────────────────────────────────────────────────────────────────╮
+│ ✻ Welcome to Claude Code!                                             │
+│                                                                       │
+│   /help for help, /status for your current setup                      │
+│                                                                       │
+│   cwd: /home/hlee-ootamp/0822/upstageailab-langchain-pjt-langchain_1  │
+╰───────────────────────────────────────────────────────────────────────╯
+● Compact summary (ctrl+r to expand)
+  ⎿  Read DEVELOPMENT_LOG.md (87 lines)
+  ⎿  Referenced file src/web/gradio_rag_complete_08231820.py
+  ⎿  Read experimental_versions/v08240001_legal_accuracy_on_hold/README.md (74 lines)
+  ⎿  5-hour limit reached ∙ resets 12am
+     /upgrade to increase your usage limit.
+
