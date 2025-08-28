@@ -1,0 +1,150 @@
+############################################
+# General Python
+############################################
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+############################################
+# Build / Packaging
+############################################
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+target/
+
+############################################
+# PyInstaller
+############################################
+*.manifest
+*.spec
+
+############################################
+# Installer logs
+############################################
+pip-log.txt
+pip-delete-this-directory.txt
+
+############################################
+# Testing / Coverage
+############################################
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+############################################
+# Translations
+############################################
+*.mo
+*.pot
+
+############################################
+# Framework-specific
+############################################
+# Django
+*.log
+local_settings.py
+
+# Flask
+instance/
+.webassets-cache
+
+# Scrapy
+.scrapy
+
+# Sphinx
+docs/_build/
+
+############################################
+# Environments
+############################################
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+############################################
+# Jupyter
+############################################
+.ipynb_checkpoints
+
+############################################
+# Tools / IDEs
+############################################
+.vscode/
+.idea/
+.ropeproject
+.spyderproject
+.spyproject
+.mypy_cache/
+.ruff_cache/
+
+############################################
+# OS files
+############################################
+.DS_Store
+Thumbs.db
+.viminfo
+
+############################################
+# Project-specific
+############################################
+# Logs and outputs
+log/
+logs/
+output/
+
+# Data and vector stores
+data/
+vector_store/
+
+# Poetry and requirements (kept untracked here)
+poetry.lock
+poetry.toml
+requirements.full.txt
+requirements.trimmed.txt
+requirements.txt
+
+# Dev-only local files
+.gitattributes
+
+# Documentation artifacts
+docs/draft/
+docs/notes/
+docs/streamlit_run.md
+!docs/assets/
+
+# Root-level media (keep local, don't track)
+/*.png
+/*.svg
+
+# Scripts to keep local-only
+scripts/comment_out_conda_in_bashrc.sh
+scripts/run_streamlit.sh
+
+# Project-specific notebooks to ignore
+notebooks/yuiyeong/01_data_ingestion_test.ipynb
