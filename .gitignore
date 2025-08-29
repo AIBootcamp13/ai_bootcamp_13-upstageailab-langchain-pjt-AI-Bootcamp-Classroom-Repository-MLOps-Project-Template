@@ -1,0 +1,9 @@
+/test.*
+outputs
+.hydra
+.env
+/vectorDB/*
+/venv
+/qdrant_storage
+*.pyc
+**test.ipynb
